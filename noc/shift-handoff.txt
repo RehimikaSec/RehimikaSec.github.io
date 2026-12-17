@@ -1,0 +1,10 @@
+NOC SHIFT HANDOFF
+-----------------
+Night shift -> day shift
+
+[03:12] Core switch healthy. All five zones up.
+[03:40] Home lab: Proxmox snapshots finished.
+[04:05] Someone left a note on the shared drive. It isn't plain text.
+        Probably the encoding that ends in "==" more often than not.
+
+note: ZmxhZ3tyM2Mwbl9wNHlzXzBmZn0gIE5pY2Ugd29yay4gU2VuZCBtZSB0aGlzIGZsYWcgaW4gYSBMaW5rZWRJbiBtZXNzYWdlIChsaW5rZWRpbi5jb20vaW4vcm9iZXJ0LWVoaW1pa2EpIGFuZCB0ZWxsIG1lIGhvdyB5b3UgZm91bmQgaXQu
