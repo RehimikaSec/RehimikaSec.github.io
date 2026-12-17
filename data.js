@@ -40,8 +40,7 @@ window.PORTFOLIO = {
     // To add your résumé: put the PDF in the assets folder as resume.pdf,
     // then delete the two slashes at the start of the next line.
     // , { label: "Résumé (PDF)", url: "assets/resume.pdf", primary: true }
-    // To add your email: delete the two slashes and put in your address.
-    // , { label: "you@example.com", url: "mailto:you@example.com" }
+    , { label: "ehimikarob@gmail.com", url: "mailto:ehimikarob@gmail.com" }
   ],
 
   zones: {
@@ -269,5 +268,5 @@ window.PORTFOLIO = {
   ],
 
   contactNote:
-    "I'm looking for entry-level roles in GRC, security operations and cloud security for after I graduate in May 2027. The best way to reach me is a LinkedIn message."
+    "I'm looking for entry-level roles in GRC, security operations and cloud security for after I graduate in May 2027. The best way to reach me is by email at ehimikarob@gmail.com."
 };
