@@ -1,0 +1,5 @@
+# If you find a security issue with this site, please let me know.
+Contact: https://www.linkedin.com/in/robert-ehimika
+Expires: 2027-12-10T23:59:00.000Z
+Preferred-Languages: en
+Canonical: https://rehimikasec.github.io/.well-known/security.txt
