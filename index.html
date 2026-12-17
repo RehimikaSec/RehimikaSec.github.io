@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--
+    Looking at the source? Good instinct.
+    There's a flag hidden on this site. Recon is half the job.
+  -->
+
+  <!-- GitHub Pages can't send custom HTTP headers, so the security policy lives here.
+       Fonts, scripts and styles are all self-hosted, so nothing third-party can load. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Robert Ehimika, cybersecurity portfolio</title>
+  <meta name="description" content="Cybersecurity student at the University of Oklahoma focused on GRC, security operations and cloud security. Projects include ScopeSweep, a first-place OAuth risk tool.">
+
+  <!-- Link preview for LinkedIn and other sites -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Robert Ehimika, cybersecurity portfolio">
+  <meta property="og:description" content="GRC, security operations and cloud security. ScopeSweep, a bank risk assessment, a log analyzer and a home lab.">
+  <meta property="og:url" content="https://rehimikasec.github.io/">
+  <meta property="og:image" content="https://rehimikasec.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="top wrap">
+    <nav class="nav" aria-label="Page sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1 data-field="name">Robert Ehimika</h1>
+    <p class="headline" data-field="headline"></p>
+    <p class="status" data-field="status"></p>
+    <ul class="links" data-list="links"></ul>
+    <ul class="highlights" data-list="highlights" aria-label="Highlights"></ul>
+  </header>
+
+  <section class="map-band" aria-labelledby="map-title">
+    <div class="wrap">
+      <div class="map-intro">
+        <h2 id="map-title">How my work connects</h2>
+        <p>Each zone is a part of my experience. Select any box to see what's in it.</p>
+      </div>
+      <div class="map-layout">
+        <div class="map" data-map>
+          <svg class="cables" aria-hidden="true" focusable="false"></svg>
+        </div>
+        <aside class="panel" data-panel aria-live="polite" aria-label="Details for the selected box"></aside>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <div class="entries" data-section="projects"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Experience</h2>
+        <div class="entries" data-section="experience"></div>
+      </div>
+    </section>
+
+    <section class="section" id="other" aria-labelledby="other-title">
+      <div class="wrap">
+        <h2 id="other-title">Coursework and labs</h2>
+        <div class="others" data-section="other"></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skills" data-list="skills"></dl>
+      </div>
+    </section>
+
+    <section class="section" id="credentials" aria-labelledby="credentials-title">
+      <div class="wrap">
+        <h2 id="credentials-title">Certifications and education</h2>
+        <div class="creds">
+          <ul class="cert-list" data-section="certs"></ul>
+          <ul class="edu-list" data-list="education"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <h2 id="about-title">About me</h2>
+        <div class="about" data-field-paragraphs="about"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p data-field="contactNote"></p>
+      <ul class="links" data-list="links"></ul>
+      <p class="flag-hint">There's a flag hidden on this site. If you find it, send it my way.</p>
+      <p class="fine">Hand-built and hosted on GitHub Pages, with no trackers or third-party scripts. To report a security issue with this site, see <a href="/.well-known/security.txt">security.txt</a>.</p>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap noscript">This page fills in its content with a small script. Turn on JavaScript, or find me on LinkedIn: linkedin.com/in/robert-ehimika</p></noscript>
+</body>
+</html>
