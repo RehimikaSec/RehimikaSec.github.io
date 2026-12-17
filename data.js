@@ -62,7 +62,7 @@ window.PORTFOLIO = {
     { zone: "tools", label: "ScopeSweep",                 caption: "1st place, OAuth risk",   entry: "scopesweep" },
     { zone: "tools", label: "Log analyzer",               caption: "Python, detection rules",  entry: "loganalyzer" },
     { zone: "grc",   label: "Grand River Community Bank", caption: "GLBA risk assessment",     entry: "bank" },
-    { zone: "grc",   label: "OUPI Cyber Clinic",          caption: "CMMC Level 1",             entry: "clinic" },
+    { zone: "grc",   label: "OUPI Cybersecurity Clinic",  caption: "Google-funded, CMMC Level 1", entry: "clinic" },
     { zone: "work",  label: "George Kaiser Family Foundation", caption: "IT, Active Directory, 50+ users", entry: "gkff" },
     { zone: "lab",   label: "Proxmox server",             caption: "LXC, Tailscale",           entry: "homelab" },
     { zone: "lab",   label: "Kali + Metasploitable",      caption: "attack practice",          entry: "homelab" },
@@ -176,16 +176,16 @@ window.PORTFOLIO = {
       id: "clinic",
       section: "experience",
       zone: "grc",
-      title: "OUPI Cyber Clinic",
+      title: "OUPI Cybersecurity Clinic",
       place: "University of Oklahoma, Tulsa",
       roles: [{ title: "Student Analyst", dates: "2026 – present" }],
       summary:
-        "The clinic helps small businesses prepare for Cybersecurity Maturity Model Certification (CMMC) Level 1 self-assessments.",
+        "Launched in 2026 with a $1 million grant from Google. The clinic gives Oklahoma small businesses, nonprofits and tribal businesses faculty-supervised cybersecurity help, including preparing for Cybersecurity Maturity Model Certification (CMMC) Level 1 self-assessments.",
       did: [
         "Currently in the clinic's training period, learning the 17 CMMC Level 1 requirements from FAR 52.204-21",
         "Part of a five-student team working under faculty supervision"
       ],
-      highlights: ["CMMC Level 1", "FAR 52.204-21", "In training"],
+      highlights: ["Funded by a $1M Google grant", "CMMC Level 1", "In training"],
       tools: ["CMMC", "FAR 52.204-21", "NIST SP 800-171"]
     },
 
